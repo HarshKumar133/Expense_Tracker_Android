@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.fintrack.app-mergeDebugResources-63:/values-watch-v21/values-watch-v21.xml",
+            "map": [
+                {
+                    "source": "/Users/harshfougat/.gradle/caches/9.3.1/transforms/999b79b14c489ddef41f2c473df28a8c/transformed/appcompat-1.6.1/res/values-watch-v21/values-watch-v21.xml",
+                    "from": {
+                        "startLines": "2,6,10",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "55,271,499",
+                        "endLines": "5,9,13",
+                        "endColumns": "12,12,12",
+                        "endOffsets": "266,494,724"
+                    }
+                }
+            ]
+        }
+    ]
+}
